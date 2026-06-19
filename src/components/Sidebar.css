@@ -1,0 +1,29 @@
+.sidebar{
+    width:220px;
+    background:#0f172a;
+    padding:20px;
+    height:100vh;
+}
+
+.sidebar h2{
+    color:white;
+    margin-bottom:30px;
+}
+
+.nav-btn{
+    display:block;
+    text-decoration:none;
+    color:white;
+    background:#1e293b;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:12px;
+    transition:0.3s;
+    font-size:18px;
+    font-weight:500;
+}
+
+.nav-btn:hover{
+    background:#3b82f6;
+    transform:translateX(8px);
+}

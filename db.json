@@ -1,0 +1,44 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Learn React",
+      "status": "done"
+    },
+    {
+      "title": "Pending Assignment complete",
+      "status": "done",
+      "id": "4kYrBRVX8rk"
+    },
+    {
+      "title": "learn SpringBoot",
+      "status": "pending",
+      "id": "YMakGVGV2A4"
+    }
+  ],
+  "habits": [
+    {
+      "id": "1",
+      "title": "Drink Water",
+      "streak": 5
+    },
+    {
+      "title": "Yoga",
+      "streak": 0,
+      "id": "TktxQqAibxQ"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "1",
+      "title": "Food",
+      "amount": 250
+    },
+    {
+      "title": "Bus Fee",
+      "amount": 1500,
+      "id": "Sv_tm7-G5lY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
