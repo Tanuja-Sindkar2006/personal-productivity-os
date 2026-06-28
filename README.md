@@ -3,6 +3,23 @@
 A modern and interactive productivity management platform built using React. This application helps users organize their daily life by managing tasks, tracking habits, monitoring expenses, planning activities, and viewing productivity insights through a clean dashboard interface.
 
 ---
+## 📸 Project Output
+
+<p align="center">
+  <img src="screenshots/Dashboard.png" width="45%">
+  <img src="screenshots/Tasks.png" width="45%">
+</p>
+
+<p align="center">
+  <img src="screenshots/Habits.png" width="45%">
+  <img src="screenshots/Expenses.png" width="45%">
+</p>
+
+<p align="center">
+  <img src="screenshots/Sync.png" width="45%">
+</p>
+
+---
 
 ## 🌟 Overview
 
@@ -279,6 +296,3 @@ B.Tech Computer Science & Engineering
 
 ---
 
-## 📄 License
-
-This project is developed for educational, academic, and portfolio purposes.
